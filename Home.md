@@ -10,5 +10,5 @@ All components on the USB miners in the images below were hand soldered into pla
 
 ## Design Process in KiCAD
 
-Schematic - [https://youtu.be/LP8PHXKfzz0](https://youtu.be/LP8PHXKfzz0)
+Schematic - [https://youtu.be/LP8PHXKfzz0](https://youtu.be/LP8PHXKfzz0)<br>
 PCB Layout - [https://youtu.be/QOA7npsJhVo](https://youtu.be/QOA7npsJhVo)
